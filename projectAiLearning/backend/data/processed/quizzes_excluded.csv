@@ -1,0 +1,2 @@
+id,date,score,total,topic,course,exclusion_reason
+21,2026-11-20,0,1,Gns3,Ntwork,"total < 5 or score outside [0, total]"

@@ -1,0 +1,62 @@
+id,date,minutes,focus_level,topic,course
+1,2026-07-19,80,1,Normalization,Databases
+2,2026-07-21,104,1,Deadlocks,Operating Systems
+3,2026-07-22,34,1,SQL Joins,Databases
+4,2026-07-23,60,1,Graphs,Data Structures
+5,2026-07-24,135,5,Trees,Data Structures
+6,2026-07-27,103,5,Trees,Data Structures
+7,2026-07-28,35,5,SQL Joins,Databases
+8,2026-07-29,83,2,Scheduling,Operating Systems
+9,2026-07-30,101,2,Scheduling,Operating Systems
+10,2026-08-01,77,1,SQL Joins,Databases
+11,2026-08-02,102,1,Graphs,Data Structures
+12,2026-08-03,117,5,Matrix Rank,Linear Algebra
+13,2026-08-04,89,5,Deadlocks,Operating Systems
+14,2026-08-05,68,2,Deadlocks,Operating Systems
+15,2026-08-06,40,5,SQL Joins,Databases
+16,2026-08-07,142,3,Matrix Rank,Linear Algebra
+17,2026-08-08,107,1,Scheduling,Operating Systems
+18,2026-08-10,49,4,Deadlocks,Operating Systems
+19,2026-08-11,127,5,Graphs,Data Structures
+20,2026-08-12,73,3,Deadlocks,Operating Systems
+21,2026-08-13,38,1,Matrix Rank,Linear Algebra
+22,2026-08-14,119,1,Matrix Rank,Linear Algebra
+23,2026-08-16,66,4,Matrix Rank,Linear Algebra
+24,2026-08-17,32,4,Deadlocks,Operating Systems
+25,2026-08-18,93,1,Graphs,Data Structures
+26,2026-08-21,80,4,Eigenvalues,Linear Algebra
+27,2026-08-23,143,2,Scheduling,Operating Systems
+28,2026-08-24,120,4,Scheduling,Operating Systems
+29,2026-08-25,59,2,Eigenvalues,Linear Algebra
+30,2026-08-28,92,5,Trees,Data Structures
+31,2026-09-01,46,5,Deadlocks,Operating Systems
+32,2026-09-02,88,5,Trees,Data Structures
+33,2026-09-03,80,1,Eigenvalues,Linear Algebra
+34,2026-09-04,37,2,Eigenvalues,Linear Algebra
+35,2026-09-08,43,1,Trees,Data Structures
+36,2026-09-09,76,5,Graphs,Data Structures
+37,2026-09-11,49,3,Eigenvalues,Linear Algebra
+38,2026-09-12,90,1,Deadlocks,Operating Systems
+39,2026-09-14,91,4,Matrix Rank,Linear Algebra
+40,2026-09-15,43,3,Normalization,Databases
+41,2026-09-16,136,2,Matrix Rank,Linear Algebra
+42,2026-09-17,97,3,SQL Joins,Databases
+43,2026-09-19,127,5,Trees,Data Structures
+44,2026-09-21,119,3,Graphs,Data Structures
+45,2026-09-22,75,2,Normalization,Databases
+46,2026-09-23,111,2,Deadlocks,Operating Systems
+47,2026-09-24,133,2,SQL Joins,Databases
+48,2026-09-25,55,5,SQL Joins,Databases
+49,2026-09-26,33,3,Trees,Data Structures
+50,2026-09-27,118,5,SQL Joins,Databases
+51,2026-09-28,133,3,Matrix Rank,Linear Algebra
+52,2026-09-29,40,2,Deadlocks,Operating Systems
+53,2026-10-01,56,4,Deadlocks,Operating Systems
+54,2026-10-02,91,3,Trees,Data Structures
+55,2026-10-03,136,1,Graphs,Data Structures
+56,2026-10-04,91,2,SQL Joins,Databases
+57,2026-10-05,41,4,Deadlocks,Operating Systems
+58,2026-10-06,122,2,Graphs,Data Structures
+59,2026-10-08,105,4,Normalization,Databases
+60,2026-10-09,108,5,Normalization,Databases
+61,2026-10-10,49,5,Deadlocks,Operating Systems

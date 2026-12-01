@@ -1,0 +1,2 @@
+id,date,minutes,focus_level,topic,course,exclusion_reason
+62,2026-11-20,1,4,Trees,Data Structures,minutes < 5 or invalid focus_level

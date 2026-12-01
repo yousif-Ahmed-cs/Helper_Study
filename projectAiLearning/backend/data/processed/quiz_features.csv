@@ -1,0 +1,30 @@
+quiz_id,date,course,topic,total_study_minutes_30d,sessions_count_30d,avg_focus_level_30d,prior_avg_quiz_score,prior_quiz_count,days_since_last_review,target_low_score
+1,2026-07-22,Data Structures,Trees,0,0,,,0,,0
+2,2026-07-26,Data Structures,Graphs,60,1,1.0,,0,3.0,0
+3,2026-07-30,Databases,Normalization,80,1,1.0,,0,11.0,0
+4,2026-08-03,Databases,SQL Joins,146,3,2.3333333333333335,,0,2.0,0
+5,2026-08-07,Operating Systems,Scheduling,184,2,2.0,,0,8.0,1
+6,2026-08-11,Operating Systems,Deadlocks,310,4,3.0,,0,1.0,0
+7,2026-08-15,Linear Algebra,Eigenvalues,0,0,,,0,,0
+8,2026-08-19,Linear Algebra,Matrix Rank,482,5,2.8,,0,3.0,0
+9,2026-08-23,Data Structures,Trees,238,2,5.0,0.8,1,27.0,0
+10,2026-08-27,Data Structures,Graphs,322,3,2.3333333333333335,0.6,1,9.0,0
+11,2026-08-31,Databases,Normalization,0,0,,0.6,1,43.0,1
+12,2026-09-04,Databases,SQL Joins,40,1,5.0,0.7,1,29.0,0
+13,2026-09-08,Operating Systems,Scheduling,263,2,3.0,0.4,1,15.0,1
+14,2026-09-12,Operating Systems,Deadlocks,78,2,4.5,0.7,1,11.0,0
+15,2026-09-16,Linear Algebra,Eigenvalues,305,5,2.4,0.7,1,5.0,0
+16,2026-09-20,Linear Algebra,Matrix Rank,227,2,3.0,0.6,1,4.0,0
+17,2026-09-24,Data Structures,Trees,350,4,4.0,0.8,2,5.0,0
+18,2026-09-28,Data Structures,Graphs,195,2,4.0,0.7,2,7.0,0
+19,2026-10-02,Databases,Normalization,118,2,2.5,0.55,2,10.0,0
+20,2026-10-06,Databases,SQL Joins,494,5,3.4,0.6499999999999999,2,2.0,0
+30,2026-11-18,Data Structures,Trees,0,0,,0.8666666666666667,3,47.0,1
+29,2026-11-19,Data Structures,Trees,0,0,,0.7000000000000001,4,48.0,1
+22,2026-11-20,Ntwork,Gns3,0,0,,,0,,0
+23,2026-11-20,Ntwork,Gns3,0,0,,,0,,1
+24,2026-11-20,Ntwork,Gns3,0,0,,,0,,1
+25,2026-11-20,Data Structures,Trees,0,0,,0.6000000000000001,5,49.0,1
+26,2026-11-20,Data Structures,Graphs,0,0,,0.6999999999999998,3,45.0,1
+27,2026-11-20,Data Structures,Trees,0,0,,0.6000000000000001,5,49.0,0
+28,2026-11-20,Data Structures,Trees,0,0,,0.6000000000000001,5,49.0,1

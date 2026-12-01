@@ -1,0 +1,30 @@
+id,date,score,total,topic,course,pct
+1,2026-07-22,8,10,Trees,Data Structures,0.8
+2,2026-07-26,6,10,Graphs,Data Structures,0.6
+3,2026-07-30,6,10,Normalization,Databases,0.6
+4,2026-08-03,7,10,SQL Joins,Databases,0.7
+5,2026-08-07,4,10,Scheduling,Operating Systems,0.4
+6,2026-08-11,7,10,Deadlocks,Operating Systems,0.7
+7,2026-08-15,7,10,Eigenvalues,Linear Algebra,0.7
+8,2026-08-19,6,10,Matrix Rank,Linear Algebra,0.6
+9,2026-08-23,8,10,Trees,Data Structures,0.8
+10,2026-08-27,8,10,Graphs,Data Structures,0.8
+11,2026-08-31,5,10,Normalization,Databases,0.5
+12,2026-09-04,6,10,SQL Joins,Databases,0.6
+13,2026-09-08,5,10,Scheduling,Operating Systems,0.5
+14,2026-09-12,7,10,Deadlocks,Operating Systems,0.7
+15,2026-09-16,8,10,Eigenvalues,Linear Algebra,0.8
+16,2026-09-20,6,10,Matrix Rank,Linear Algebra,0.6
+17,2026-09-24,10,10,Trees,Data Structures,1.0
+18,2026-09-28,7,10,Graphs,Data Structures,0.7
+19,2026-10-02,7,10,Normalization,Databases,0.7
+20,2026-10-06,8,10,SQL Joins,Databases,0.8
+30,2026-11-18,2,10,Trees,Data Structures,0.2
+29,2026-11-19,2,10,Trees,Data Structures,0.2
+22,2026-11-20,7,10,Gns3,Ntwork,0.7
+23,2026-11-20,0,10,Gns3,Ntwork,0.0
+24,2026-11-20,0,10,Gns3,Ntwork,0.0
+25,2026-11-20,2,10,Trees,Data Structures,0.2
+26,2026-11-20,1,10,Graphs,Data Structures,0.1
+27,2026-11-20,7,10,Trees,Data Structures,0.7
+28,2026-11-20,2,10,Trees,Data Structures,0.2
