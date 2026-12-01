@@ -1,0 +1,23 @@
+تشغيل نسخة الكود (LangChain) - Planner Agent
+
+الفكرة: نفس الـ workflow بتاع n8n بس مكتوب Python. كل node في n8n بقى دالة في planner.py (مكتوب فوق الملف كل node بيقابل إيه).
+
+الملفات: planner.py, schedule.txt, exams.txt, requirements.txt (حطهم كلهم في فولدر واحد).
+
+الخطوات:
+1) افتح terminal جديد (مش اللي شغال فيه n8n) ادخل الفولدر:
+   cd المسار\planner_code
+2) نزّل المكتبات:
+   pip install -r requirements.txt
+3) افتح schedule.txt وحط مواعيدك، كل ميعاد في سطر:
+   Sat 09:00-11:00 Networks lecture
+   (اليوم بالإنجليزي 3 حروف، الوقت 24 ساعة)
+4) افتح exams.txt وحط امتحاناتك:
+   2026-12-10 Networks
+5) شغّل الـ backend في terminal تاني: uvicorn app.main:app --port 8000
+6) (اختياري) Ollama شغال بموديل. لو اسمه مش llama3.2 غيّره في أول planner.py (MODEL).
+7) شغّل:
+   python planner.py
+8) هتلاقي study_plan.xlsx في نفس الفولدر. افتحه.
+
+لو Ollama مش شغال الكود بيكمل ويطلع الجدول من غير نصايح الـ AI.
